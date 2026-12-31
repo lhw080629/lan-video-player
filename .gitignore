@@ -1,0 +1,18 @@
+# 识别引擎运行时（便携 Python、模型、CUDA 库）不进仓库
+ai/*
+!ai/asr_worker.py
+!ai/cache/
+ai/cache/*
+!ai/cache/.gitkeep
+
+# 编译产物
+*.exe
+*.pdb
+*.obj
+
+# 字幕与日志
+*.srt
+*.log
+*.out.txt
+*.err.txt
+.patch*.ps1
